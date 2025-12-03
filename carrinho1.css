@@ -1,0 +1,221 @@
+﻿body {
+    font-family: Arial, sans-serif;
+    background-color: #111;
+    color: #fff;
+    margin: 0;
+    padding: 20px;
+}
+
+form {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+    background: #1a1a1a;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 12px rgba(255,255,255,0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+    margin: 0;
+    color: #fff;
+}
+
+.cabecalhoCarrinho {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 15px;
+    font-weight: bold;
+    background-color: #222;
+    border-radius: 8px;
+    border: 2px solid #333;
+    gap: 10px;
+}
+
+    .cabecalhoCarrinho span {
+        text-align: center;
+    }
+
+.produtoCarrinho {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr) auto;
+    align-items: center;
+    padding: 18px;
+    background: #181818;
+    border: 1px solid #333;
+    margin-top: 12px;
+    border-radius: 8px;
+    transition: background .2s, transform .15s;
+    gap: 10px;
+}
+
+    .produtoCarrinho:hover {
+        background-color: #222;
+        transform: scale(1.01);
+    }
+
+    .produtoCarrinho span {
+        text-align: center;
+        font-size: 16px;
+    }
+
+    .produtoCarrinho button {
+        padding: 10px 14px;
+        background-color: #fff;
+        color: #000;
+        border: 0;
+        border-radius: 6px;
+        cursor: pointer;
+        font-weight: bold;
+        transition: .2s;
+    }
+
+        .produtoCarrinho button:hover {
+            background-color: #ccc;
+        }
+
+.botoesLado {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+    .botoesLado button,
+    .botoesLado input,
+    .botoesLado .btnCarrinho {
+        padding: 12px 20px;
+        font-size: 16px;
+        font-weight: bold;
+        border-radius: 6px;
+        cursor: pointer;
+        border: 2px solid #fff;
+        background-color: #111;
+        color: #fff;
+        transition: .2s;
+        flex: 1 1 150px;
+        min-width: 120px;
+    }
+
+        .botoesLado button:hover,
+        .botoesLado input:hover,
+        .botoesLado .btnCarrinho:hover {
+            background-color: #fff;
+            color: #000;
+        }
+
+@media (max-width: 600px) {
+    .botoesLado {
+        flex-direction: column;
+        align-items: center;
+    }
+
+        .botoesLado button,
+        .botoesLado input,
+        .botoesLado .btnCarrinho {
+            width: 80%;
+            min-width: unset;
+        }
+
+    .cabecalhoCarrinho,
+    .produtoCarrinho {
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+    }
+
+        .produtoCarrinho button {
+            grid-column: 1 / -1;
+            width: 100%;
+        }
+}
+
+#lblTotal {
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 20px;
+    color: #fff;
+}
+
+#lblMensagemErro {
+    font-size: 16px;
+    color: #ff5555;
+    text-align: center;
+}
+
+#lblVazio {
+    font-size: 18px;
+    font-weight: bold;
+    color: #aaa;
+    text-align: center;
+    margin-top: 30px;
+}
+button, input[type="button"], input[type="submit"], .btnCarrinho {
+    padding: 10px 18px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    border: 2px solid #fff;
+    background-color: #111;
+    color: #fff;
+    transition: 0.2s;
+}
+
+    button:hover, input[type="button"]:hover, input[type="submit"]:hover, .btnCarrinho:hover {
+        background-color: #fff;
+        color: #000;
+    }
+
+.botoesLado {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+    .botoesLado button,
+    .botoesLado input,
+    .botoesLado .btnCarrinho {
+        flex: 1 1 120px;
+        min-width: 120px;
+    }
+
+@media (max-width: 768px) {
+    .botoesLado {
+        flex-direction: column;
+        align-items: center;
+    }
+
+        .botoesLado button,
+        .botoesLado input,
+        .botoesLado .btnCarrinho {
+            width: 80%;
+            min-width: unset;
+        }
+}
+
+#pnlConfirmar button {
+    padding: 8px 16px;
+    font-size: 14px;
+    border-radius: 6px;
+    border: 2px solid #fff;
+    background-color: #111;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+    #pnlConfirmar button:hover {
+        background-color: #fff;
+        color: #000;
+    }

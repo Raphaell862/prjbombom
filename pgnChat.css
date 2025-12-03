@@ -1,0 +1,125 @@
+﻿
+.caixaMensagem {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.caixaMensagem1 {
+    background-color: #ffffff;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 10px;
+    height: 400px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.caixaMensagem2 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+    align-items: center;
+}
+    .caixaMensagem2 input[type="text"],
+    .caixaMensagem2 input[type="file"],
+    .caixaMensagem2 textarea {
+        padding: 6px;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+        flex: 1 1 auto;
+        min-width: 150px;
+    }
+
+    /* Botões */
+    .caixaMensagem2 button,
+    .caixaMensagem button,
+    .caixaMensagem input[type="submit"] {
+        padding: 6px 12px;
+        border: none;
+        border-radius: 5px;
+        background-color: #4CAF50;
+        color: white;
+        cursor: pointer;
+        transition: background 0.3s;
+    }
+
+        .caixaMensagem2 button:hover,
+        .caixaMensagem button:hover {
+            background-color: #45a049;
+        }
+
+/* Labels de mensagens */
+.msgCliente {
+    padding: 5px 10px;
+    border-radius: 8px;
+    max-width: 70%;
+    word-wrap: break-word;
+}
+
+    /* Mensagem do usuário alinhada à direita */
+    .msgCliente.usuario {
+        background-color: #dcf8c6;
+        align-self: flex-end;
+    }
+    .msgCliente.cliente {
+        background-color: #ffffff;
+        border: 1px solid #ccc;
+        align-self: flex-start;
+    }
+.caixaMensagem1 img {
+    border-radius: 5px;
+    max-width: 200px;
+    max-height: 200px;
+}
+#Voltar {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #f44336; 
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+    margin-bottom: 20px;
+}
+
+    #Voltar:hover {
+        background-color: #d32f2f;
+        transform: scale(1.05);
+    }
+
+/* Responsividade */
+@media screen and (max-width: 600px) {
+    #Voltar {
+        width: 100%;
+        padding: 12px 0;
+        font-size: 18px;
+    }
+}
+
+/* Responsividade */
+@media screen and (max-width: 600px) {
+    main {
+        margin: 60px 10px 20px;
+    }
+
+    .caixaMensagem2 {
+        flex-direction: column;
+    }
+
+        .caixaMensagem2 input[type="text"] {
+            width: 100%;
+        }
+
+    .caixaMensagem1 {
+        height: 300px;
+    }
+
+        .caixaMensagem1 img {
+            max-width: 100%;
+            height: auto;
+        }
+}

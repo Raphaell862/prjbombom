@@ -1,0 +1,92 @@
+﻿.aspNetHidden,
+.aspNetHidden input {
+    position: absolute !important;
+    left: -9999px !important;
+    top: -9999px !important;
+    width: 0 !important;
+    height: 0 !important;
+    overflow: hidden !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+}
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f9; 
+    margin: 0;
+    padding: 0;
+    display: flex; /* Habilita o Flexbox para centralização */
+    justify-content: center; 
+    align-items: center;
+    min-height: 100vh; 
+}
+
+/* Estilo do container principal do formulário */
+#form1 > div {
+    background-color: #ffffff; /* Fundo branco para o bloco do formulário */
+    padding: 40px;
+    border-radius: 10px; /* Bordas arredondadas */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px; 
+    text-align: center;
+}
+
+/* Estilo dos parágrafos/rótulos */
+p {
+    color: #333;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    text-align: left; /* Alinha o texto do rótulo à esquerda */
+    font-size: 0.9em;
+}
+
+/* Estilo dos campos de entrada (TextBox) */
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box; /* Inclui padding e borda na largura total */
+    font-size: 1em;
+    transition: border-color 0.3s;
+}
+
+    input[type="text"]:focus,
+    input[type="password"]:focus {
+        border-color: #007bff; 
+        outline: none;
+    }
+
+/* Estilo dos botões */
+input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+#btnEnviar {
+    background-color: #28a745;
+    color: white;
+}
+
+    #btnEnviar:hover {
+        background-color: #218838;
+    }
+
+#Button1 {
+    background-color: #007bff; 
+    color: white;
+}
+
+    #Button1:hover {
+        background-color: #0056b3;
+    }

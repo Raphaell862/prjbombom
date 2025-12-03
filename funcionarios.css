@@ -1,0 +1,683 @@
+﻿.chat-container {
+    width: 95%;
+    max-width: 900px;
+    margin: 25px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    font-family: "Segoe UI", Roboto, Arial;
+}
+
+.chat-header {
+    background: linear-gradient(135deg, #1a73e8, #155ec0);
+    color: white;
+    padding: 18px 22px;
+    border-radius: 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+}
+
+    .chat-header h2 {
+        margin: 0;
+        font-size: 22px;
+        font-weight: 600;
+    }
+
+    .chat-header span {
+        font-size: 15px;
+        opacity: 0.9;
+    }
+
+.btn-back {
+    background: rgba(255,255,255,0.2);
+    border: 1px solid rgba(255,255,255,0.3);
+    color: white;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.25s;
+    backdrop-filter: blur(4px);
+}
+
+    .btn-back:hover {
+        background: rgba(255,255,255,0.35);
+        border-color: rgba(255,255,255,0.45);
+    }
+
+.caixaMensagem {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+}
+
+.caixaMensagem1 {
+    background: #f7f9fc;
+    height: 420px;
+    border-radius: 12px;
+    padding: 15px;
+    overflow-y: auto;
+    box-shadow: inset 0 0 8px rgba(0,0,0,0.08);
+    border: 1px solid #e3e6ee;
+}
+
+    .caixaMensagem1::-webkit-scrollbar {
+        width: 8px;
+    }
+
+    .caixaMensagem1::-webkit-scrollbar-thumb {
+        background: #c5c9d3;
+        border-radius: 5px;
+    }
+
+.caixaMensagem2 {
+    margin-top: 18px;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+#txtMensagem {
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid #cbd1dd !important;
+    font-size: 15px;
+    outline: none;
+}
+
+    #txtMensagem:focus {
+        border-color: #1a73e8 !important;
+        box-shadow: 0 0 4px rgba(26,115,232,0.4);
+    }
+
+.btn {
+    padding: 10px 18px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 15px;
+    letter-spacing: 0.3px;
+    transition: 0.25s;
+}
+
+.btn-send {
+    background: linear-gradient(135deg, #2e7d32, #1e6d24);
+    color: white;
+    box-shadow: 0 3px 10px rgba(46,125,50,0.35);
+}
+
+    .btn-send:hover {
+        background: linear-gradient(135deg, #3b8e40, #2a7b34);
+    }
+
+.btn-cancel {
+    background: linear-gradient(135deg, #c62828, #b71c1c);
+    color: white;
+    padding: 12px 22px;
+    box-shadow: 0 3px 10px rgba(198,40,40,0.35);
+}
+
+    .btn-cancel:hover {
+        background: linear-gradient(135deg, #d84343, #c62828);
+    }
+
+.chat-footer {
+    display: flex;
+    justify-content: center;
+    padding: 18px;
+    margin-top: -10px;
+}
+body.body-funcionario {
+    margin: 0;
+    padding: 0;
+    background: #f5f5f5;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+.painel-header {
+    background: #2c3e50;
+    color: white;
+    padding: 20px;
+}
+
+.header-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.header-nome,
+.header-id,
+.header-cpf {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* MAIN */
+.painel-main {
+    margin: 0 auto;
+    max-width: 600px;
+    padding: 25px;
+}
+
+.painel-lista-botoes {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.painel-botao {
+    width: 100%;
+    padding: 22px;
+    font-size: 22px;
+    font-weight: bold;
+    background: #3498db;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+}
+
+    .painel-botao:hover {
+        background: #2980b9;
+        transform: scale(1.02);
+    }
+
+
+
+/* --- CSS CHAT FUNCIONARIO --- */
+.appReclamacoesPage {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+    .appReclamacoesPage * {
+        box-sizing: border-box;
+    }
+
+    .appReclamacoesPage .appReclamacoesCabecalho {
+        background-color: #ffffff;
+        padding: 20px 40px;
+        display: grid;
+        grid-template-columns: 1fr auto 1fr;
+        align-items: center;
+        border-bottom: 2px solid #e0e0e0;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+        flex-shrink: 0;
+    }
+
+        .appReclamacoesPage .appReclamacoesCabecalho h1 {
+            color: #2c3e50;
+            font-size: 1.8rem;
+            margin: 0;
+            text-align: center;
+            grid-column: 2;
+        }
+
+    /* --- Estilos Base para Botões e Links --- */
+    .appReclamacoesPage .appBtnVoltarTopo,
+    .appReclamacoesPage .appReclamacaoBtnAtender,
+    .appReclamacoesPage .appBtnVoltarRodape {
+        text-decoration: none;
+        font-weight: bold;
+        transition: all 0.3s ease;
+        cursor: pointer;
+        border-radius: 5px;
+    }
+
+        /* Foco para acessibilidade */
+        .appReclamacoesPage .appBtnVoltarTopo:focus-visible,
+        .appReclamacoesPage .appReclamacaoBtnAtender:focus-visible,
+        .appReclamacoesPage .appBtnVoltarRodape:focus-visible {
+            outline: 3px solid #2980b9;
+            outline-offset: 2px;
+        }
+
+    /* Botão Voltar (Topo) */
+    .appReclamacoesPage .appBtnVoltarTopo {
+        grid-column: 1;
+        justify-self: start;
+        background-color: #7f8c8d;
+        color: white;
+        padding: 10px 20px;
+        font-size: 1rem;
+        border: none;
+    }
+
+        .appReclamacoesPage .appBtnVoltarTopo:hover {
+            background-color: #95a5a6;
+            transform: translateY(-2px);
+        }
+
+    /* --- Container Main --- */
+    .appReclamacoesPage .appReclamacoesContainer {
+        max-width: 900px;
+        width: 90%;
+        margin: 40px auto;
+        background-color: #ffffff;
+        border-radius: 8px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        overflow: hidden;
+        flex-grow: 1;
+    }
+
+    .appReclamacoesPage .appReclamacoesListaCabecalho {
+        padding: 20px 25px;
+        background-color: #ecf0f1;
+        border-bottom: 1px solid #e0e0e0;
+    }
+
+        .appReclamacoesPage .appReclamacoesListaCabecalho h2 {
+            color: #2c3e50;
+            font-size: 1.4rem;
+            margin: 0;
+        }
+
+    /* --- Lista de Tickets (Contêiner Mãe) --- */
+    .appReclamacoesPage .appReclamacoesLista {
+        max-height: 65vh; /* Altura máxima para caber na tela */
+        overflow-y: auto;
+    }
+
+        /* Estilo da Barra de Rolagem */
+        .appReclamacoesPage .appReclamacoesLista::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        .appReclamacoesPage .appReclamacoesLista::-webkit-scrollbar-track {
+            background: #f1f1f1;
+            border-radius: 10px;
+        }
+
+        .appReclamacoesPage .appReclamacoesLista::-webkit-scrollbar-thumb {
+            background: #ccc;
+            border-radius: 10px;
+        }
+
+            .appReclamacoesPage .appReclamacoesLista::-webkit-scrollbar-thumb:hover {
+                background: #aaa;
+            }
+
+    /* --- Item Individual do Ticket --- */
+    .appReclamacoesPage .appReclamacaoItem {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 25px;
+        border-bottom: 1px solid #f0f0f0;
+        transition: background-color 0.2s ease, transform 0.2s ease;
+        gap: 15px;
+    }
+
+        .appReclamacoesPage .appReclamacaoItem:nth-child(odd) {
+            background-color: #fdfdfd;
+        }
+
+        .appReclamacoesPage .appReclamacaoItem:last-child {
+            border-bottom: none;
+        }
+
+        /* Efeito Hover do Item */
+        .appReclamacoesPage .appReclamacaoItem:hover {
+            background-color: #f5f5f5;
+            transform: translateX(5px);
+        }
+
+    .appReclamacoesPage .appReclamacaoNome {
+        font-size: 1.1rem;
+        font-weight: 600;
+        color: #2c3e50;
+        word-break: break-word;
+    }
+
+    /* Botão Atender */
+    .appReclamacoesPage .appReclamacaoBtnAtender {
+        background-color: #27ae60;
+        color: white;
+        padding: 8px 18px;
+        font-size: 0.9rem;
+        flex-shrink: 0;
+        border: none;
+    }
+
+        .appReclamacoesPage .appReclamacaoBtnAtender:hover {
+            background-color: #2ecc71;
+            color: white;
+            transform: scale(1.05);
+        }
+
+    /* --- Footer --- */
+    .appReclamacoesPage .appReclamacoesFooter {
+        width: 100%;
+        text-align: center;
+        padding: 30px 40px;
+        background-color: #f4f7f6;
+        flex-shrink: 0;
+    }
+
+    .appReclamacoesPage .appBtnVoltarRodape {
+        background-color: transparent;
+        color: #7f8c8d;
+        padding: 10px 20px;
+        font-size: 1rem;
+        border: 2px solid #7f8c8d;
+    }
+
+        .appReclamacoesPage .appBtnVoltarRodape:hover {
+            background-color: #7f8c8d;
+            color: white;
+        }
+    .appReclamacoesPage .containerControle {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        margin: 20px auto;
+        max-width: 800px;
+        padding: 15px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        background-color: #f9f9f9;
+    }
+
+    .appReclamacoesPage .labelInfo {
+        min-width: 120px;
+        font-weight: bold;
+        color: #333;
+        white-space: nowrap;
+        flex-shrink: 0;
+    }
+
+    .appReclamacoesPage .inputDados {
+        flex-grow: 1;
+        padding: 8px;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+    }
+
+    .appReclamacoesPage .btnAcao {
+        background-color: #007bff;
+        color: white;
+        padding: 8px 15px;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+        font-weight: 600;
+        transition: background-color 0.3s ease;
+        flex-shrink: 0;
+    }
+
+        .appReclamacoesPage .btnAcao:hover {
+            background-color: #0056b3;
+        }
+       /*CSS DO ChatFuncionario/aspx*/
+.chat-container {
+    width: 95%;
+    max-width: 900px;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.chat-header {
+    background: #1a73e8;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 18px;
+    font-weight: bold;
+}
+.chat-container {
+    width: 95%;
+    max-width: 900px;
+    margin: 25px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    font-family: "Segoe UI", Roboto, Arial;
+}
+
+.chat-header {
+    background: linear-gradient(135deg, #1a73e8, #155ec0);
+    color: white;
+    padding: 18px 22px;
+    border-radius: 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+}
+
+    .chat-header h2 {
+        margin: 0;
+        font-size: 22px;
+        font-weight: 600;
+    }
+
+    .chat-header span {
+        font-size: 15px;
+        opacity: 0.9;
+    }
+
+.btn-back {
+    background: rgba(255,255,255,0.2);
+    border: 1px solid rgba(255,255,255,0.3);
+    color: white;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.25s;
+    backdrop-filter: blur(4px);
+}
+
+    .btn-back:hover {
+        background: rgba(255,255,255,0.35);
+        border-color: rgba(255,255,255,0.45);
+    }
+
+.caixaMensagem {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+}
+
+.caixaMensagem1 {
+    background: #f7f9fc;
+    height: 420px;
+    border-radius: 12px;
+    padding: 15px;
+    overflow-y: auto;
+    box-shadow: inset 0 0 8px rgba(0,0,0,0.08);
+    border: 1px solid #e3e6ee;
+}
+
+    .caixaMensagem1::-webkit-scrollbar {
+        width: 8px;
+    }
+
+    .caixaMensagem1::-webkit-scrollbar-thumb {
+        background: #c5c9d3;
+        border-radius: 5px;
+    }
+
+.caixaMensagem2 {
+    margin-top: 18px;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+#txtMensagem {
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid #cbd1dd !important;
+    font-size: 15px;
+    outline: none;
+}
+
+    #txtMensagem:focus {
+        border-color: #1a73e8 !important;
+        box-shadow: 0 0 4px rgba(26,115,232,0.4);
+    }
+
+.btn {
+    padding: 10px 18px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 15px;
+    letter-spacing: 0.3px;
+    transition: 0.25s;
+}
+
+.btn-send {
+    background: linear-gradient(135deg, #2e7d32, #1e6d24);
+    color: white;
+    box-shadow: 0 3px 10px rgba(46,125,50,0.35);
+}
+
+    .btn-send:hover {
+        background: linear-gradient(135deg, #3b8e40, #2a7b34);
+    }
+
+.btn-cancel {
+    background: linear-gradient(135deg, #c62828, #b71c1c);
+    color: white;
+    padding: 12px 22px;
+    box-shadow: 0 3px 10px rgba(198,40,40,0.35);
+}
+
+    .btn-cancel:hover {
+        background: linear-gradient(135deg, #d84343, #c62828);
+    }
+
+.chat-footer {
+    display: flex;
+    justify-content: center;
+    padding: 18px;
+    margin-top: -10px;
+}
+.caixaMensagem {
+    width: 100%;
+    max-width: 600px;
+    margin: 20px auto;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    height: 80vh;
+    background-color: #fefefe;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+.caixaMensagem1 {
+    flex: 1;
+    padding: 15px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+    .caixaMensagem1::-webkit-scrollbar {
+        width: 6px;
+    }
+
+    .caixaMensagem1::-webkit-scrollbar-thumb {
+        background-color: #aaa;
+        border-radius: 3px;
+    }
+
+.msgCliente {
+    background-color: #d1e7dd;
+    color: #0f5132;
+    padding: 10px 15px;
+    border-radius: 15px;
+    margin-bottom: 10px;
+    max-width: 80%;
+    align-self: flex-start; /* CLIENTE = ESQUERDA ✔ */
+    word-wrap: break-word;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.msgFuncionario {
+    background-color: #f8d7da;
+    color: #842029;
+    padding: 10px 15px;
+    border-radius: 15px;
+    margin-bottom: 10px;
+    max-width: 80%;
+    align-self: flex-end; /* FUNCIONÁRIO = DIREITA ✔ */
+    word-wrap: break-word;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+
+.msgData {
+    font-size: 10px;
+    color: #555;
+    margin-top: 3px;
+}
+
+.caixaMensagem2 {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 10px;
+    border-top: 1px solid #ddd;
+    background-color: #f1f1f1;
+    align-items: center;
+}
+
+    .caixaMensagem2 input[type="text"], .caixaMensagem2 textarea, .caixaMensagem2 .aspNetTextBox {
+        flex: 1;
+        min-width: 150px;
+        padding: 8px 12px;
+        border: 1px solid #ccc;
+        border-radius: 25px;
+        margin-right: 10px;
+        outline: none;
+        transition: 0.2s;
+    }
+
+        .caixaMensagem2 input[type="text"]:focus {
+            border-color: #28a745;
+            box-shadow: 0 0 5px rgba(40,167,69,0.5);
+        }
+
+    /* FileUpload */
+    .caixaMensagem2 input[type="file"] {
+        margin-right: 10px;
+    }
+
+    /* Botão enviar */
+    .caixaMensagem2 button, .caixaMensagem2 .aspNetButton {
+        padding: 8px 20px;
+        background-color: #28a745;
+        color: #fff;
+        border: none;
+        border-radius: 25px;
+        cursor: pointer;
+        transition: 0.2s;
+    }
+
+        .caixaMensagem2 button:hover, .caixaMensagem2 .aspNetButton:hover {
+            background-color: #218838;
+        }

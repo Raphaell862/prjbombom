@@ -1,0 +1,1069 @@
+﻿body {
+    background-color: #f5f5f5;
+    font-family: "Times New Roman", serif;
+}
+
+
+/* HEADER */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.caixaContemOpcionais {
+    width: 100%;
+    height: 14vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: black;
+    padding: 0 2%;
+    box-sizing: border-box;
+}
+
+
+.logo-nome-wrapper {
+    display: flex;
+    align-items: center;
+}
+
+.caixaLogotipo {
+    margin-left: 5%;
+    margin-top: 0.5vh;
+    width: 9%;
+    height: 14vh;
+    background-image: url(imagens/logo.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    flex-shrink: 0;
+}
+
+.caixaNome {
+    margin-right: 16%;
+    width: auto;
+    display: flex;
+    justify-content: flex-start;
+    z-index: 1002;
+    position: relative;
+    margin-left: 15px;
+}
+
+.h1NomeEmpresa {
+    margin: 0;
+    font-size: 12vh;
+    color: white;
+    white-space: nowrap;
+}
+
+.caixaPesquisaDesktop {
+    width: 35%;
+    max-width: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.caixaPesquisaMobile {
+    display: none;
+    flex-grow: 1;
+    margin: 0 15px;
+}
+
+.barraPesquisa {
+    width: 100%;
+    padding: 8px 12px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 20px 0 0 20px;
+    border-right: none;
+    outline: none;
+    height: 38px;
+    box-sizing: border-box;
+}
+
+.btnPesquisa {
+    padding: 8px 12px;
+    font-size: 16px;
+    background-color: #ffcc00;
+    border: 1px solid #ffcc00;
+    border-radius: 0 20px 20px 0;
+    cursor: pointer;
+    color: black;
+    height: 38px;
+    box-sizing: border-box;
+}
+
+.caixaContemBotao {
+    width: auto;
+    flex-basis: 160px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.caixaContemBotao2 {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+
+.caixaButaoCadastro,
+.caixaButaoCarrinho,
+.caixaButaoSuporte {
+    width: 32px;
+    height: 32px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    cursor: pointer;
+}
+
+.caixaButaoCadastro {
+    background-image: url(imagens/cadastro.png);
+}
+
+.caixaButaoCarrinho {
+    background-image: url(imagens/carrinho.png);
+}
+
+.caixaButaoSuporte {
+    background-image: url(imagens/suporte.png);
+}
+
+.caixaContemMenus {
+    width: 100%;
+    height: 6vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4%;
+    background-color: black;
+}
+
+.caixadeopcaodemenu1 {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.linkMenu1, .linkMenu11 {
+    color: white;
+    text-decoration: none;
+    padding: 10px 18px;
+    transition: .3s;
+}
+
+
+    .linkMenu1:hover, .linkMenu11:hover {
+        background-color: #ffcc00;
+        color: black;
+    }
+
+.caixaMenuLinks {
+    display: none;
+    position: absolute;
+    top: 6vh;
+    background-color: #1a1a1a;
+    width: 200px;
+    border-radius: 6px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+}
+
+.caixadeopcaodemenu1:hover .caixaMenuLinks {
+    display: block;
+}
+
+.caixaMenuLinks a {
+    display: block;
+    padding: 10px;
+    color: white;
+    text-decoration: none;
+}
+
+    .caixaMenuLinks a:hover {
+        background-color: #333;
+    }
+
+.submenu {
+    position: relative;
+}
+
+.subopcao {
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 100%;
+    width: 200px;
+    background-color: #1a1a1a;
+    border-radius: 6px;
+}
+
+.submenu:hover .subopcao {
+    display: block;
+}
+
+.subopcao a:hover {
+    background-color: #ffcc00;
+    color: black;
+}
+
+main {
+    padding-top: 22vh;
+    display: flex;
+    justify-content: center;
+}
+
+.caixaMain2 {
+    width: 95%;
+    display: flex;
+    flex-direction: column;
+    gap: 6vh;
+}
+
+.caixaCamisas, .caixaCalsas, .caixaAcessorios, .caixaInfantil {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2%;
+}
+
+.caixaProduto {
+    width: 18%;
+    background-color: white;
+    height: 50vh;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.2);
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 2%;
+}
+
+.caixaProduto1 {
+    width: 100%;
+    height: 38vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.imgProduto {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.caixaProduto:hover .imgProduto {
+    transform: scale(1.05);
+}
+
+.caixaProduto2 {
+    height: 12vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.lblNomeProduto {
+    font-size: 2.5vh;
+}
+
+.lblPrecoProduto {
+    font-size: 3vh;
+    color: orange;
+}
+footer {
+    width: 100%;
+    height: 70vh;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+}
+
+.caixaFooterPrincipal {
+    width: 95%;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.caixaFooter {
+    width: 25%;
+    min-width: 200px;
+    padding: 15px 0;
+}
+
+.pTxtFooter {
+    margin-left: 5%;
+    font-size: 2.6vh;
+    font-weight: bold;
+}
+
+.aLinkFooter {
+    display: block;
+    color: white;
+    font-size: 2.2vh;
+    margin-left: 5%;
+    margin-top: 5px;
+    text-decoration: none;
+    transition: .2s;
+}
+
+    .aLinkFooter:hover {
+        color: #ffcc00;
+    }
+
+
+
+/* HEADER MOBILE */
+.mobile-header {
+    display: none;
+    flex-direction: column;
+    background-color: black;
+    color: white;
+    position: fixed;
+    width: 100%;
+    z-index: 1001;
+}
+
+
+
+.mobile-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 14vh;
+    padding: 0 5%;
+}
+
+.mobile-hamburger {
+    font-size: 5vh;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.mobile-menu {
+    display: none;
+    flex-direction: column;
+    background-color: rgba(26, 26, 26, 0.98);
+    position: fixed;
+    top: 14vh;
+    left: 0;
+    width: 100%;
+    height: 86vh;
+    overflow-y: auto;
+    box-sizing: border-box;
+}
+
+    .mobile-menu a {
+        color: white;
+        padding: 15px;
+        text-decoration: none;
+        border-bottom: 1px solid #333;
+    }
+
+        .mobile-menu a:hover {
+            background-color: #ffcc00;
+            color: black;
+        }
+
+.mobile-submenu {
+    display: flex;
+    flex-direction: column;
+}
+
+.mobile-subopcao {
+    display: none;
+    flex-direction: column;
+    padding-left: 15px;
+    background-color: #333;
+}
+
+.mobile-submenu a:hover + .mobile-subopcao,
+.mobile-submenu a.active + .mobile-subopcao {
+    display: flex;
+}
+
+.mobile-subopcao a {
+    padding: 10px;
+    font-size: 3vh;
+}
+
+@media screen and (max-width: 1400px) {
+    .caixaProduto {
+        width: 23%;
+        height: auto;
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    .desktop-header {
+        display: none;
+    }
+
+    .mobile-header {
+        display: flex;
+    }
+
+        .mobile-header .caixaLogotipo {
+            width: 50px;
+            height: 50px;
+            flex-shrink: 0;
+            margin-left: 0;
+        }
+
+    .caixaPesquisaDesktop {
+        display: none;
+    }
+
+    .caixaPesquisaMobile {
+        display: flex;
+    }
+
+    main {
+        padding-top: 20vh;
+    }
+
+    .caixaNomeMobile {
+        display: none;
+    }
+
+    .h1NomeMobile {
+        display: none;
+    }
+
+    .caixaProduto {
+        width: 31%;
+        height: auto;
+    }
+
+    .caixaProduto1 {
+        height: 30vh;
+    }
+
+    .lblNomeProduto {
+        font-size: 2vh;
+    }
+
+    .lblPrecoProduto {
+        font-size: 2.5vh;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .caixaProduto {
+        width: 48%;
+    }
+
+    .caixaProduto1 {
+        height: 28vh;
+    }
+}
+
+
+
+@media screen and (max-width: 600px) {
+
+    .caixaProduto {
+        width: 100%;
+        margin-bottom: 2%;
+        flex-shrink: 1;
+    }
+
+    .caixaProduto1 {
+        height: 35vh;
+    }
+
+    .lblNomeProduto {
+        font-size: 2.2vh;
+    }
+
+    .lblPrecoProduto {
+        font-size: 2.8vh;
+    }
+}
+@media screen and (max-width: 480px) {
+    .caixaMensagem {
+        width: 95%;
+        height: 85vh;
+    }
+
+    .caixaMensagem2 {
+        flex-direction: column;
+    }
+
+        .caixaMensagem2 input[type="text"],
+        .caixaMensagem2 input[type="file"] {
+            width: 100%;
+        }
+
+    .caixaMensagem .aspNetButton {
+        font-size: 13px;
+        padding: 10px;
+    }
+}
+@media (max-width: 768px) {
+
+    .desktop-header {
+        display: none !important;
+        visibility: hidden !important;
+    }
+
+    .mobile-header {
+        display: block;
+        width: 100%;
+        background: #111;
+        color: #fff;
+        padding: 10px 15px;
+    }
+
+    .mobile-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .caixaLogotipo {
+        width: 45px;
+        height: 45px;
+        background-size: cover;
+        background-position: center;
+    }
+
+    .caixaPesquisaMobile {
+        flex: 1;
+        display: flex;
+        gap: 5px;
+    }
+
+    .barraPesquisa {
+        width: 100%;
+        padding: 7px;
+        border-radius: 6px;
+        border: 1px solid #ccc;
+        font-size: 0.9rem;
+    }
+
+    .btnPesquisa {
+        padding: 7px 10px;
+        border-radius: 6px;
+        border: none;
+        background: #333;
+        cursor: pointer;
+        font-size: 1rem;
+        color: white;
+    }
+
+    .mobile-hamburger {
+        font-size: 26px;
+        cursor: pointer;
+        padding: 5px;
+        color: white;
+    }
+
+
+    .mobile-menu {
+        display: none;
+        flex-direction: column;
+        background: #222;
+        padding: 10px;
+        gap: 10px;
+    }
+
+        .mobile-menu a {
+            color: white;
+            padding: 10px 5px;
+            background: #333;
+            border-radius: 5px;
+            text-decoration: none;
+            font-size: 1rem;
+            display: block;
+        }
+
+    /* Submenus mobile */
+    .mobile-submenu > a {
+        background: #444;
+    }
+
+    .mobile-subopcao {
+        display: none;
+        flex-direction: column;
+        padding-left: 15px;
+        gap: 8px;
+        margin-top: 5px;
+    }
+
+        .mobile-subopcao a {
+            background: #555;
+        }
+
+
+
+    .caixaMain2 {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .caixaCamisas,
+    .caixaCalsas,
+    .caixaAcessorios,
+    .caixaInfantil {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .caixaProduto {
+        padding: 8px;
+        border-radius: 8px;
+        background: white;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .imgProduto {
+        width: 100%;
+        height: auto;
+        border-radius: 6px;
+    }
+
+    .lblNomeProduto {
+        font-size: 0.9rem;
+        font-weight: bold;
+        display: block;
+    }
+
+    .lblPrecoProduto {
+        font-size: 0.85rem;
+        color: #444;
+    }@media (max-width: 768px) {
+
+    .desktop-header {
+        display: none !important;
+        visibility: hidden !important;
+    }
+
+    .mobile-header {
+        display: block;
+        width: 100%;
+        background: #111;
+        color: #fff;
+        padding: 10px 15px;
+    }
+
+    .mobile-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .caixaLogotipo {
+        width: 45px;
+        height: 45px;
+        background-size: cover;
+        background-position: center;
+    }
+
+    .caixaPesquisaMobile {
+        flex: 1;
+        display: flex;
+        gap: 5px;
+    }
+
+    .barraPesquisa {
+        width: 100%;
+        padding: 7px;
+        border-radius: 6px;
+        border: 1px solid #ccc;
+        font-size: 0.9rem;
+    }
+
+    .btnPesquisa {
+        padding: 7px 10px;
+        border-radius: 6px;
+        border: none;
+        background: #333;
+        cursor: pointer;
+        font-size: 1rem;
+        color: white;
+    }
+
+    .mobile-hamburger {
+        font-size: 26px;
+        cursor: pointer;
+        padding: 5px;
+        color: white;
+    }
+
+
+    .mobile-menu {
+        display: none;
+        flex-direction: column;
+        background: #222;
+        padding: 10px;
+        gap: 10px;
+    }
+
+    .mobile-menu a {
+        color: white;
+        padding: 10px 5px;
+        background: #333;
+        border-radius: 5px;
+        text-decoration: none;
+        font-size: 1rem;
+        display: block;
+    }
+
+    .mobile-submenu > a {
+        background: #444;
+    }
+
+    .mobile-subopcao {
+        display: none;
+        flex-direction: column;
+        padding-left: 15px;
+        gap: 8px;
+        margin-top: 5px;
+    }
+
+    .mobile-subopcao a {
+        background: #555;
+    }
+
+
+    .caixaMain2 {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .caixaCamisas,
+    .caixaCalsas,
+    .caixaAcessorios,
+    .caixaInfantil {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    /* Produtos */
+    .caixaProduto {
+        padding: 8px;
+        border-radius: 8px;
+        background: white;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .imgProduto {
+        width: 100%;
+        height: auto;
+        border-radius: 6px;
+    }
+
+    .lblNomeProduto {
+        font-size: 0.9rem;
+        font-weight: bold;
+        display: block;
+    }
+
+    .lblPrecoProduto {
+        font-size: 0.85rem;
+        color: #444;
+    }
+
+    @media (max-width: 480px) {
+
+        .caixaCamisas,
+        .caixaCalsas,
+        .caixaAcessorios,
+        .caixaInfantil {
+            grid-template-columns: 1fr;
+        }
+
+        .mobile-top {
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .caixaPesquisaMobile {
+            order: 3;
+            width: 100%;
+            margin-top: 8px;
+        }
+
+        .mobile-hamburger {
+            order: 2;
+        }
+    }
+}
+
+    @media (max-width: 480px) {
+
+        .caixaCamisas,
+        .caixaCalsas,
+        .caixaAcessorios,
+        .caixaInfantil {
+            grid-template-columns: 1fr;
+        }
+
+        .mobile-top {
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .caixaPesquisaMobile {
+            order: 3;
+            width: 100%;
+            margin-top: 8px;
+        }
+
+        .mobile-hamburger {
+            order: 2;
+        }
+    }
+}
+#page-fila-atendimento {
+    --fila-cor-fundo: #f4f7f6;
+    --fila-cor-container: #ffffff;
+    --fila-cor-texto: #333;
+    --fila-cor-titulo: #2c3e50;
+    --fila-cor-borda: #e0e0e0;
+    --fila-cor-divisor: #f0f0f0;
+    --fila-cor-cabecalho-lista: #ecf0f1;
+    --fila-cor-primaria: #27ae60;
+    --fila-cor-primaria-hover: #2ecc71;
+    --fila-cor-secundaria: #7f8c8d;
+    --fila-cor-secundaria-hover: #95a5a6;
+    --fila-cor-foco: #2980b9;
+    --fila-fonte-principal: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --fila-raio-borda: 8px;
+    --fila-padding-container: 40px;
+    --fila-padding-item: 20px 25px;
+    --fila-padding-btn: 8px 18px;
+    --fila-padding-btn-voltar: 10px 20px;
+}
+
+#page-fila-atendimento {
+    font-family: var(--fila-fonte-principal);
+    background-color: var(--fila-cor-fundo);
+    color: var(--fila-cor-texto);
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+/* ---------- Painel de confirmação ---------- */
+#pnlConfirmar {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #ffffff;
+    padding: 25px;
+    width: 320px;
+    max-width: 90%;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+    text-align: center;
+    z-index: 9999;
+    animation: fadeIn 0.2s ease-out;
+}
+
+/* Animação suave */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translate(-50%, -45%);
+    }
+
+    to {
+        opacity: 1;
+        transform: translate(-50%, -50%);
+    }
+}
+
+/* ---------- Texto da pergunta ---------- */
+#lblPergunta {
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 20px;
+    display: block;
+}
+
+/* ---------- Botões ---------- */
+#btnSim, #btnNao {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.2s ease;
+    width: 100px;
+    margin: 5px;
+}
+
+/* Botão SIM = verde */
+#btnSim {
+    background-color: #28a745;
+    color: white;
+}
+
+    #btnSim:hover {
+        background-color: #1e7e34;
+    }
+
+/* Botão NÃO = vermelho/cinza dependendo do uso */
+#btnNao {
+    background-color: #dc3545;
+    color: white;
+}
+
+    #btnNao:hover {
+        background-color: #b52a36;
+    }
+
+    /* Quando virar “OK” ele fica azul */
+    #btnNao[value="OK"] {
+        background-color: #007bff;
+    }
+
+        #btnNao[value="OK"]:hover {
+            background-color: #0056b3;
+        }
+
+/* ---------- Fundo escuro atrás do popup ---------- */
+.carrinho-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.35);
+    z-index: 9998;
+}
+/* Painel central do carrinho */
+#pnlConfirmar {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 320px;
+    max-width: 90%;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+    text-align: center;
+    z-index: 9999;
+    animation: fadeInPopup 0.25s ease-out;
+}
+
+/* Animação suave */
+@keyframes fadeInPopup {
+    from {
+        opacity: 0;
+        transform: translate(-50%, -45%);
+    }
+
+    to {
+        opacity: 1;
+        transform: translate(-50%, -50%);
+    }
+}
+
+/* Texto da pergunta */
+#lblPergunta {
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 20px;
+    display: block;
+}
+
+/* Botões */
+#btnSim, #btnNao {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 8px;
+    width: 100px;
+    transition: 0.2s ease-in-out;
+}
+
+/* Botão SIM (verde) */
+#btnSim {
+    background-color: #28a745;
+    color: white;
+}
+
+    #btnSim:hover {
+        background-color: #218838;
+    }
+
+/* Botão NÃO (vermelho) */
+#btnNao {
+    background-color: #dc3545;
+    color: white;
+}
+
+    #btnNao:hover {
+        background-color: #c82333;
+    }
+
+    /* Quando o botão NÃO vira OK */
+    #btnNao[value="OK"] {
+        background-color: #007bff;
+    }
+
+        #btnNao[value="OK"]:hover {
+            background-color: #0069d9;
+        }
+
+@media (max-width: 768px) {
+
+    .caixaCamisas,
+    .caixaCalsas,
+    .caixaAcessorios,
+    .caixaInfantil {
+        margin-bottom: 25px;
+        padding-bottom: 10px;
+    }
+
+    /* Espaço interno geral do main */
+    .caixaMain2 {
+        padding: 15px !important;
+    }
+    .caixaProduto {
+        margin-bottom: 15px;
+    }
+
+    footer,
+    .caixaFooterPrincipal {
+        margin-top: 35px;
+        padding-top: 15px;
+    }
+
+    .caixaFooterPrincipal {
+        padding-bottom: 20px;
+    }
+}
+
+.painelMensagem {
+    width: 95%;
+    margin: 0 auto 2vh auto; /* Centraliza e dá espaçamento */
+    padding: 1vh;
+    background-color: #ffcc00;
+    color: black;
+    font-size: 2.5vh;
+    text-align: center;
+    border-radius: 6px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+}
