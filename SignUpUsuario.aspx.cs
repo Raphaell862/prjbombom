@@ -16,7 +16,7 @@ namespace lojaRoupasOnline
 
         protected void Page_Load(object sender, EventArgs e)
         {
-            conexao = new Conexao(ConfigurationManager.ConnectionStrings["DataBase"].ConnectionString); //nigger maldito
+            conexao = new Conexao(ConfigurationManager.ConnectionStrings["DataBase"].ConnectionString);
         }
 
         protected void btnEnviar_Click(object sender, EventArgs e)
